@@ -2,6 +2,10 @@
 
 A production-grade CI/CD pipeline demonstrating modern DevOps practices, advanced deployment strategies, and comprehensive security features with serverless architecture.
 
+## Portfolio
+
+Built by [Ifedayo Idowu](https://ifedayo-idowu.pages.dev/), DevOps engineer and web developer. Read the [DevOps CI/CD case study](https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/).
+
 ## 🎯 Overview
 
 This project showcases:
